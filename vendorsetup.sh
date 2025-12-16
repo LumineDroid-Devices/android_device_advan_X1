@@ -9,6 +9,8 @@ curl https://github.com/blumengarten/frameworks_native/commit/41b67e7e9c24cfb761
   git am --abort >/dev/null 2>&1
 }
 
+cd ../../
+
 echo "- Applying fenrir compatiblity patches"
 cd system/core
 curl https://github.com/Nothing-2A/android_system_core/commit/8ff6e7a68523c3b870d8dcd5713c71ea15b43dd2.patch | git am || {
